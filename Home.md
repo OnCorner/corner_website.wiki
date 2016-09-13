@@ -18,6 +18,8 @@
 
 `git add .`
 
+`git commit -m ''`
+
 `git push origin master`
 
 1.) Go to [Heroku](https://heroku.com)
