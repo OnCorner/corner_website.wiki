@@ -8,9 +8,9 @@
 
 `git checkout master`
 
-`git pull origin master`
-
 `git pull origin dev`
+
+`git pull origin master`
 
 `git push origin master`
 
