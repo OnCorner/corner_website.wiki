@@ -16,7 +16,7 @@
 
 `webpack -p`
 
-**CHECK CODE IN BROWSER**
+CHECK CODE IN BROWSER
 
 `git add .`
 
